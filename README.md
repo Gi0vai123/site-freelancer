@@ -4,6 +4,8 @@ Site de uma página que apresenta meus serviços como freelancer: **sites, desig
 
 Feito com **HTML, CSS e JavaScript puros**, sem framework e sem etapa de build.
 
+**Site no ar:** [gi0vai123.github.io/site-freelancer](https://gi0vai123.github.io/site-freelancer/)
+
 ## O que tem no site
 
 - **Serviços e preços:** tabela de preço por item em cada área, com botão de orçamento que já abre o WhatsApp com a mensagem pronta.
